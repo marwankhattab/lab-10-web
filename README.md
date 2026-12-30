@@ -6,6 +6,11 @@ Marawan Ayman Khattab - 24P0364
 
 A small todo app with an Express and MongoDB backend (`server/`) and a React frontend (`client/`).
 
+## Live app
+
+- Frontend: https://frontend-production-2d338413.up.railway.app
+- Backend: https://backend-production-d675a48c.up.railway.app/api/health
+
 ## Run the backend with Docker
 
 ```sh
@@ -43,8 +48,8 @@ tests, builds and runs the Docker image, then starts the Compose stack and saves
 
 | Service | Root directory | Variables |
 | --- | --- | --- |
-| backend | `/server` | `MONGO_URI=${{MongoDB.MONGO_URL}}`, `CLIENT_URL=<frontend URL>` |
+| backend | `/server` | `PORT=5000`, `MONGO_URI=${{MongoDB.MONGO_URL}}`, `CLIENT_URL=<frontend URL>` |
 | MongoDB | Railway database | |
-| frontend | `/client` | `VITE_API_URL=<backend URL>` |
+| frontend | `/client` | `PORT=3000`, `VITE_API_URL=<backend URL>` |
 
 **Wait for CI** is on for both app services, so a failing test stops the deployment.
