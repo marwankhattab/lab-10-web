@@ -42,7 +42,8 @@ docker compose up --build
 ## Tests and CI
 
 Run `npm ci` and `npm test` inside `server/`. The workflow in `.github/workflows/ci.yml` runs the
-tests, builds and runs the Docker image, then starts the Compose stack and saves a todo in MongoDB.
+tests on every push to `main`. `.github/workflows/docker.yml` can be started by hand from the Actions
+tab. It builds and runs the Docker image, then starts the Compose stack and saves a todo in MongoDB.
 
 ## Railway
 
